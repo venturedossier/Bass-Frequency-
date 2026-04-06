@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Waveform icon for launcher -->
+    <path
+        android:fillColor="#6C3FC9"
+        android:pathData="M30,64 L30,44 Q30,42 32,42 L36,42 Q38,42 38,44 L38,64 Q38,66 36,66 L32,66 Q30,66 30,64 Z" />
+    <path
+        android:fillColor="#8A5DD4"
+        android:pathData="M42,70 L42,38 Q42,36 44,36 L48,36 Q50,36 50,38 L50,70 Q50,72 48,72 L44,72 Q42,72 42,70 Z" />
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M54,76 L54,32 Q54,30 56,30 L60,30 Q62,30 62,32 L62,76 Q62,78 60,78 L56,78 Q54,78 54,76 Z" />
+    <path
+        android:fillColor="#8A5DD4"
+        android:pathData="M66,70 L66,38 Q66,36 68,36 L72,36 Q74,36 74,38 L74,70 Q74,72 72,72 L68,72 Q66,72 66,70 Z" />
+    <path
+        android:fillColor="#6C3FC9"
+        android:pathData="M78,64 L78,44 Q78,42 80,42 L84,42 Q86,42 86,44 L86,64 Q86,66 84,66 L80,66 Q78,66 78,64 Z" />
+</vector>

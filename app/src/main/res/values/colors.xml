@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Used only for XML themes / splash screen; runtime theming is in Compose Color.kt -->
+    <color name="background">#0A0A0F</color>
+    <color name="primary">#6C3FC9</color>
+    <color name="secondary">#00E5FF</color>
+</resources>

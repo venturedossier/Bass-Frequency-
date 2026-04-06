@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Exclude sensitive token storage from cloud backups -->
+    <exclude domain="sharedpref" path="spotify_tokens.xml" />
+    <exclude domain="database" path="." />
+</full-backup-content>

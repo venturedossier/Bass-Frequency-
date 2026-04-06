@@ -1,0 +1,11 @@
+# Copy this file to local.properties and fill in your Spotify credentials.
+# local.properties is gitignored and must NEVER be committed.
+#
+# 1. Create a Spotify app at https://developer.spotify.com/dashboard
+# 2. Add "bassfrequency://callback" as a Redirect URI
+# 3. Copy your Client ID below
+
+sdk.dir=/path/to/your/android/sdk
+
+SPOTIFY_CLIENT_ID=your_spotify_client_id_here
+SPOTIFY_REDIRECT_URI=bassfrequency://callback
